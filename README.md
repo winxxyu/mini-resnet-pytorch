@@ -1,5 +1,7 @@
 # Mini-ResNet from Scratch (PyTorch)
 
+English | [简体中文](README_zh.md)
+
 From-scratch PyTorch implementation of a Residual Network (`ResBlock` + configurable-depth `MiniResNet`) on Fashion-MNIST, built to verify the **degradation problem** and the role of skip connections through controlled depth ablations.
 
 ## Architecture & Experimental Protocol
