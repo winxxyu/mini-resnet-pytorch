@@ -1,6 +1,6 @@
 # 从零实现 Mini-ResNet (PyTorch)
 
-[English](README.md) | 简体中文
+[English](README.md) | **简体中文**
 
 基于 PyTorch 从零实现的残差网络（`ResBlock` + 可配置深度的 `MiniResNet`），在 Fashion-MNIST 数据集上通过控制变量的深度与残差消融实验，复现并验证深度网络中的 **退化现象（Degradation Problem）** 与跳线连接（Skip Connection）的作用。
 
