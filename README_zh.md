@@ -1,4 +1,4 @@
-# Mini-ResNet from Scratch (PyTorch)
+# 从零实现 Mini-ResNet (PyTorch)
 
 [English](README.md) | 简体中文
 
