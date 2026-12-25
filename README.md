@@ -27,3 +27,6 @@ From-scratch PyTorch implementation of a Residual Network (`ResBlock` + configur
 pip install -r requirements.txt
 python mini_resnet.py
 ```
+
+## Note
+All core model modules (`ResBlock`, `MiniResNet`) and training/evaluation loops were written by hand in PyTorch under AI guidance as a self-study exercise. AI tools assisted with the plotting script and README documentation.
